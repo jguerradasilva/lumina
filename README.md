@@ -10,7 +10,7 @@
 
 *An accessibility-first web application for tasks, focus mode, and Pomodoro routines.*
 
-[About](#-about) • [Features](#-features) • [Installation](#-installation-and-setup) • [Accessibility](#-accessibility) • [Technology](#-technology-stack)
+[About](#-about) • [Features](#-features) • [Installation](#-installation-and-setup) • [Accessibility](#-accessibility) • [Technology](#technology-stack)
 
 </div>
 
@@ -73,6 +73,8 @@ Lumina is designed with inclusive interaction in mind:
 - High-contrast and dark-mode options
 - Configurable font size
 - Responsive layouts for a range of devices
+
+<a id="technology-stack"></a>
 
 ## 🛠️ Technology Stack
 
